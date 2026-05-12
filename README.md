@@ -14,3 +14,4 @@ https://cdn.jsdelivr.net/gh/EPIXSMedia/TTO-Images@master/cms-images/<filename>
 
 The app's `cms_seed.json` references these URLs directly. Per-commit caching
 is automatic — `@master` always resolves to latest.
+
